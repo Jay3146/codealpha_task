@@ -3,7 +3,7 @@ CodeAlpha Internship Tasks
 This repository contains all the tasks completed as part of the CodeAlpha Mobile App Development Internship.
 Each task is implemented as a separate Flutter project and demonstrates different app development concepts.
 
-Projects Included
+-Projects Included
 1️. QUIZZ – Flashcard Quiz App
 Flashcard-based learning app
 Add, edit, delete flashcards
@@ -33,22 +33,22 @@ Local data storage
 
 Folder: LinguaLearn_task4
 
-🛠 Tech Stack
+-Tech Stack
 
 Flutter
 Dart
 Material Design
 
-How to Run Any Project:
+-How to Run Any Project:
 
 Open the project folder in VS Code
 
-Run:
+-Run:
 
 flutter pub get
 flutter run
 
-Build APK
+-Build APK
 
 Inside any project folder:
 
